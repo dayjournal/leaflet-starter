@@ -1,6 +1,6 @@
 {
   "name": "leaflet-starter",
-  "version": "1.9.4.22",
+  "version": "1.9.4.23",
   "private": true,
   "description": "Start Leaflet easily with TypeScript and Vite",
   "scripts": {
@@ -28,7 +28,7 @@
     "@types/node": "^24.19.2",
     "prettier": "^3.9.10",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "dependencies": {
     "leaflet": "^1.9.4"
